@@ -29,6 +29,7 @@ pipeline {
                     sh '''
                         docker run --rm --network host --user $(id -u):$(id -g) \
                           -e SONAR_HOST_URL="$SONAR_HOST" -e SONAR_TOKEN="$SONAR_TOKEN" \
+                          -e SONAR_USER_HOME=/usr/src/.sonar-home \
                           -v "$WORKSPACE":/usr/src sonarsource/sonar-scanner-cli
                     '''
                 }
