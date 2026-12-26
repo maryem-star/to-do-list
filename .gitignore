@@ -4,3 +4,7 @@ coverage/
 .env
 .sonar-home/
 .scannerwork/
+
+.terraform/
+*.tfstate
+*.tfstate.*
